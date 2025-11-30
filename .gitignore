@@ -1,0 +1,30 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.dylib
+
+# Virtual environments
+carenv/
+.venv/
+venv/
+env/
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+*.spec
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
